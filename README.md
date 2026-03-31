@@ -9,7 +9,9 @@ i must type morning and click the suggest option which will give me tge results 
 
 
 ![imad picture 2](https://github.com/user-attachments/assets/8428e6e4-d531-4f4a-b1b1-50500a0ffa00)
-Type "mid morning" and click the suggest button will give out the suggestion as follows, "Reach out to a colleague" and rest button to clear all the suggestion given
+Type "mid morning" and click the suggest button will give out the suggestion as follows, "Reach out to a colleague" and rest button to clear all the suggestion given.
+
+The following link is my vedio explaining how my app works : https://youtu.be/R-pGpfWS0Qg?si=_aMcABzs_p9M2cEf
 
 
 ![imad picture 3](https://github.com/user-attachments/assets/56cc3be7-1e27-40d8-9ca1-5bdfd0ea2824)
